@@ -42,6 +42,8 @@ done
 wp option update blog_public 0
 wp option update timezone_string Asia/Tbilisi
 wp eval-file /opt/import-pages.php
+wp eval-file /opt/import-site-settings.php
+wp eval-file /opt/import-catalog-taxonomies.php
 wp rewrite structure '/%postname%' --hard
 echo "Сайт: $WP_URL"
 echo "Админка: $WP_URL/wp-admin/"

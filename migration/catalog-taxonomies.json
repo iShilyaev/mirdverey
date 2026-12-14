@@ -1,0 +1,506 @@
+{
+  "categories": [
+    {
+      "name": "Межкомнатные двери",
+      "slug": "interroom",
+      "order": 0,
+      "image": "source/images/icons/01.jpg",
+      "source_paths": [
+        "/interroom"
+      ]
+    },
+    {
+      "name": "Входные двери",
+      "slug": "entrance",
+      "order": 1,
+      "image": "source/images/icons/02.jpg",
+      "source_paths": [
+        "/entrance"
+      ]
+    },
+    {
+      "name": "Двери для частных домов",
+      "slug": "dveri-dom",
+      "order": 2,
+      "image": "source/images/icons/14.jpg",
+      "source_paths": [
+        "/dveri-dom"
+      ]
+    },
+    {
+      "name": "Противопожарные двери",
+      "slug": "protivopozharnye",
+      "order": 3,
+      "image": "source/images/icons/15.jpg",
+      "source_paths": [
+        "/protivopozharnye"
+      ]
+    },
+    {
+      "name": "Арки",
+      "slug": "arches",
+      "order": 4,
+      "image": "source/images/icons/03.jpg",
+      "source_paths": [
+        "/arches"
+      ]
+    },
+    {
+      "name": "Пластиковые окна",
+      "slug": "okna",
+      "order": 5,
+      "image": "source/images/icons/05.jpg",
+      "source_paths": [
+        "/okna"
+      ]
+    },
+    {
+      "name": "Отделка балконов",
+      "slug": "balkony",
+      "order": 6,
+      "image": "source/images/icons/06.jpg",
+      "source_paths": []
+    },
+    {
+      "name": "Натяжные потолки",
+      "slug": "potolki",
+      "order": 7,
+      "image": "source/images/icons/07.jpg",
+      "source_paths": [
+        "/potolki"
+      ]
+    },
+    {
+      "name": "Лестницы из массива",
+      "slug": "lestnicy",
+      "order": 8,
+      "image": "source/images/icons/09.jpg",
+      "source_paths": [
+        "/lestnicy"
+      ]
+    },
+    {
+      "name": "Мебель под старину",
+      "slug": "mebel-pod-starinu",
+      "order": 9,
+      "image": "source/images/icons/16.jpg",
+      "source_paths": [
+        "/mebel-pod-starinu"
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "name": "Алтай-Мастер",
+      "slug": "altaj-master",
+      "order": 13,
+      "image": "source/images/virtuemart/manufacturer/resized/altaimaster_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/altaj-master",
+        "/catalog/manufacturer/altaj-master"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Аргус",
+      "slug": "argus",
+      "order": 14,
+      "image": "source/images/virtuemart/manufacturer/resized/argus_222x315.png",
+      "source_paths": [
+        "/catalog/manufacturers/argus",
+        "/catalog/manufacturer/argus"
+      ],
+      "category_paths": [
+        "/entrance/argus"
+      ]
+    },
+    {
+      "name": "AurumDoors",
+      "slug": "aurumdoors",
+      "order": 1,
+      "image": "source/images/virtuemart/manufacturer/resized/aurum_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/aurumdoors",
+        "/catalog/manufacturer/aurumdoors"
+      ],
+      "category_paths": [
+        "/interroom/aurumdoors"
+      ]
+    },
+    {
+      "name": "AxelDoors",
+      "slug": "axeldoors",
+      "order": 2,
+      "image": "source/images/virtuemart/manufacturer/resized/axeldoors_222x315.png",
+      "source_paths": [
+        "/catalog/manufacturers/chdk",
+        "/catalog/manufacturer/chdk"
+      ],
+      "category_paths": [
+        "/interroom/chdk"
+      ]
+    },
+    {
+      "name": "Дубрава Сибирь",
+      "slug": "dubrava-sibir",
+      "order": 20,
+      "image": "source/images/virtuemart/manufacturer/resized/dubr_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/dubrava-sibir",
+        "/catalog/manufacturer/dubrava-sibir"
+      ],
+      "category_paths": [
+        "/interroom/dubrava-sibir"
+      ]
+    },
+    {
+      "name": "Двери Алтай",
+      "slug": "dveri-altaj",
+      "order": 17,
+      "image": "source/images/virtuemart/manufacturer/resized/dverialtay_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/dveri-altaj",
+        "/catalog/manufacturer/dveri-altaj"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Двери из массива",
+      "slug": "dveri-iz-massiva",
+      "order": 18,
+      "image": "source/images/virtuemart/manufacturer/resized/massiv_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/dveri-iz-massiva",
+        "/catalog/manufacturer/dveri-iz-massiva"
+      ],
+      "category_paths": [
+        "/interroom/dveri-iz-massiva"
+      ]
+    },
+    {
+      "name": "Дверная линия",
+      "slug": "dvernaya-liniya",
+      "order": 19,
+      "image": "source/images/virtuemart/manufacturer/resized/dverlinia_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/dvernaya-liniya",
+        "/catalog/manufacturer/dvernaya-liniya"
+      ],
+      "category_paths": [
+        "/interroom/dvernaya-liniya"
+      ]
+    },
+    {
+      "name": "Fineber",
+      "slug": "fineber",
+      "order": 4,
+      "image": "source/images/virtuemart/manufacturer/resized/fineber_222x315.png",
+      "source_paths": [
+        "/catalog/manufacturers/fineber",
+        "/catalog/manufacturer/fineber"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Форпост",
+      "slug": "forpost",
+      "order": 28,
+      "image": "source/images/virtuemart/manufacturer/resized/forpost_222x315.png",
+      "source_paths": [
+        "/catalog/manufacturers/forpost",
+        "/catalog/manufacturer/forpost"
+      ],
+      "category_paths": [
+        "/entrance/forpost"
+      ]
+    },
+    {
+      "name": "Фрегат",
+      "slug": "fregat",
+      "order": 29,
+      "image": "source/images/virtuemart/manufacturer/resized/fregat3_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/fregat",
+        "/catalog/manufacturer/fregat"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Леском",
+      "slug": "leskom",
+      "order": 22,
+      "image": "source/images/virtuemart/manufacturer/resized/leskom_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/leskom",
+        "/catalog/manufacturer/leskom"
+      ],
+      "category_paths": [
+        "/interroom/leskom",
+        "/interroom/leskom"
+      ]
+    },
+    {
+      "name": "Лесма",
+      "slug": "lesma",
+      "order": 23,
+      "image": "source/images/virtuemart/manufacturer/resized/lesma_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/lesma",
+        "/catalog/manufacturer/lesma"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Lui DOOR",
+      "slug": "lui-door",
+      "order": 6,
+      "image": "source/images/virtuemart/manufacturer/resized/luidoor_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/lui-door",
+        "/catalog/manufacturer/lui-door"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Aquadoor Zargo",
+      "slug": "aquadoor-zargo",
+      "order": 0,
+      "image": "source/images/virtuemart/manufacturer/resized/aquadoorzargo_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/mario-rioli",
+        "/catalog/manufacturer/mario-rioli"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Optima Porte",
+      "slug": "optima-porte",
+      "order": 7,
+      "image": "source/images/virtuemart/manufacturer/resized/optimporte_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/optima-porte",
+        "/catalog/manufacturer/optima-porte"
+      ],
+      "category_paths": [
+        "/interroom/optima-porte",
+        "/interroom/optima-porte",
+        "/interroom/optima-porte"
+      ]
+    },
+    {
+      "name": "Принцип",
+      "slug": "printsip",
+      "order": 24,
+      "image": "source/images/virtuemart/manufacturer/resized/princip_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/printsip",
+        "/catalog/manufacturer/printsip"
+      ],
+      "category_paths": [
+        "/interroom/printsip"
+      ]
+    },
+    {
+      "name": "PROFIL DOORS",
+      "slug": "profil-doors",
+      "order": 8,
+      "image": "source/images/virtuemart/manufacturer/resized/profildoors_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/profil-doors",
+        "/catalog/manufacturer/profil-doors"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Puerto",
+      "slug": "puerto",
+      "order": 9,
+      "image": "source/images/virtuemart/manufacturer/resized/puerto_222x315.png",
+      "source_paths": [
+        "/catalog/manufacturers/puerto",
+        "/catalog/manufacturer/puerto"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "РЕНЦ",
+      "slug": "rents",
+      "order": 25,
+      "image": "source/images/virtuemart/manufacturer/resized/renc_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/rents",
+        "/catalog/manufacturer/rents"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Ретвизан",
+      "slug": "retvizan",
+      "order": 26,
+      "image": "source/images/virtuemart/manufacturer/resized/retvizan7_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/retvizan",
+        "/catalog/manufacturer/retvizan"
+      ],
+      "category_paths": [
+        "/entrance/retvizan"
+      ]
+    },
+    {
+      "name": "FlyDoors",
+      "slug": "flydoors",
+      "order": 5,
+      "image": "source/images/virtuemart/manufacturer/resized/sibprofil_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/sibir-profil",
+        "/catalog/manufacturer/sibir-profil"
+      ],
+      "category_paths": [
+        "/interroom/sibir-profil",
+        "/interroom/sibir-profil"
+      ]
+    },
+    {
+      "name": "Собрание",
+      "slug": "sobranie",
+      "order": 27,
+      "image": "source/images/virtuemart/manufacturer/resized/sobranie_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/sobranie",
+        "/catalog/manufacturer/sobranie"
+      ],
+      "category_paths": [
+        "/interroom/sobranie"
+      ]
+    },
+    {
+      "name": "STEEL DOOR",
+      "slug": "steel-door",
+      "order": 10,
+      "image": "source/images/virtuemart/manufacturer/resized/steeldoor_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/steel-door",
+        "/catalog/manufacturer/steel-door"
+      ],
+      "category_paths": [
+        "/entrance/steel-door"
+      ]
+    },
+    {
+      "name": "TIXX",
+      "slug": "tixx",
+      "order": 11,
+      "image": "source/images/virtuemart/manufacturer/resized/tixx_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/tixx",
+        "/catalog/manufacturer/tixx"
+      ],
+      "category_paths": []
+    },
+    {
+      "name": "Центурион (г. Новосибирск)",
+      "slug": "centurion",
+      "order": 30,
+      "image": "source/images/virtuemart/manufacturer/resized/centurion_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/tsenturion-g-novosibirsk",
+        "/catalog/manufacturer/tsenturion-g-novosibirsk"
+      ],
+      "category_paths": [
+        "/entrance/centurion",
+        "/entrance/centurion"
+      ]
+    },
+    {
+      "name": "FERRONI (Цитадель)",
+      "slug": "ferroni",
+      "order": 3,
+      "image": "source/images/virtuemart/manufacturer/resized/citadel2_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/tsitadel",
+        "/catalog/manufacturer/tsitadel"
+      ],
+      "category_paths": [
+        "/entrance/tsitadel",
+        "/entrance/tsitadel",
+        "/entrance/tsitadel",
+        "/entrance/tsitadel"
+      ]
+    },
+    {
+      "name": "Валста",
+      "slug": "valsta",
+      "order": 15,
+      "image": "source/images/virtuemart/manufacturer/resized/logo-1_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/valsta",
+        "/catalog/manufacturer/valsta"
+      ],
+      "category_paths": [
+        "/interroom/valsta"
+      ]
+    },
+    {
+      "name": "ВЫБОР",
+      "slug": "vybor",
+      "order": 16,
+      "image": "source/images/virtuemart/manufacturer/resized/vibor_222x315.jpg",
+      "source_paths": [
+        "/catalog/manufacturers/vybor",
+        "/catalog/manufacturer/vybor"
+      ],
+      "category_paths": [
+        "/entrance/vybor"
+      ]
+    },
+    {
+      "name": "ЮДМ",
+      "slug": "yudm",
+      "order": 31,
+      "image": "source/images/virtuemart/manufacturer/resized/udm_222x315.png",
+      "source_paths": [
+        "/catalog/manufacturers/yudm",
+        "/catalog/manufacturer/yudm"
+      ],
+      "category_paths": [
+        "/entrance/yudm"
+      ]
+    },
+    {
+      "name": "ZaDoor",
+      "slug": "zadoor",
+      "order": 12,
+      "image": "",
+      "source_paths": [
+        "/catalog/manufacturers/zadoor",
+        "/catalog/manufacturer/zadoor"
+      ],
+      "category_paths": [
+        "/interroom/zadoor"
+      ]
+    },
+    {
+      "name": "Завод стальных дверей Сибирь",
+      "slug": "zavod-stalnykh-dverej-sibir",
+      "order": 21,
+      "image": "source/images/virtuemart/manufacturer/resized/logo_sibir_222x315.png",
+      "source_paths": [
+        "/catalog/manufacturers/zavod-stalnykh-dverej-sibir",
+        "/catalog/manufacturer/zavod-stalnykh-dverej-sibir"
+      ],
+      "category_paths": [
+        "/entrance/sibir"
+      ]
+    }
+  ],
+  "home_replacements": [
+    {
+      "old": "<div class=\"custom\">\n<p>\n<div class=\"row\">\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/interroom\">\n<img alt=\"Межкомнатные двери\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/01.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Межкомнатные двери</div>\n</div>\n</a>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/entrance\">\n<img alt=\"Входные двери\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/02.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Входные двери</div>\n</div>\n</a>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/dveri-dom\">\n<img alt=\"Двери для частных домов\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/14.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Двери для частных домов</div>\n</div>\n</a>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/protivopozharnye\">\n<img alt=\"Противопожарные двери\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/15.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Противопожарные двери</div>\n</div>\n</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/arches\">\n<img alt=\"Арки\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/03.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Арки</div>\n</div>\n</a>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/okna\">\n<img alt=\"Пластиковые окна\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/05.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Пластиковые окна</div>\n</div>\n</a>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/okna\">\n<img alt=\"Отделка балконов\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/06.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Отделка балконов</div>\n</div>\n</a>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/potolki\">\n<img alt=\"Натяжные потолки\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/07.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Натяжные потолки</div>\n</div>\n</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/lestnicy\">\n<img alt=\"Лестницы из массива\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/09.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Лестницы из массива</div>\n</div>\n</a>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n<a class=\"item1\" data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/mebel-pod-starinu\">\n<img alt=\"Мебель под старину\" class=\"pic\" decoding=\"async\" src=\"__MD_ASSET__/source/images/icons/16.jpg\"/>\n<div class=\"ttl_i\">\n<div class=\"ttl\">Мебель под старину</div>\n</div>\n</a>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n</div>\n</div>\n<div class=\"col-lg-3 col-md-6 col-sm-6\">\n</div>\n</p></div>",
+      "new": "[md_product_categories]"
+    },
+    {
+      "old": "<section id=\"sp-section-14\"><div class=\"container\"><div class=\"container-inner\"><div class=\"row\"><div class=\"col-lg-12\" id=\"sp-user4\"><div class=\"sp-column\"><div class=\"sp-module\"><div class=\"sp-module-content\">\n<div class=\"manufacturer-slider\">\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/mario-rioli\">\n<div class=\"manufacturer-image\">\n<img alt=\"aquadoorzargo\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/aquadoorzargo_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/aurumdoors\">\n<div class=\"manufacturer-image\">\n<img alt=\"aurum\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/aurum_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/chdk\">\n<div class=\"manufacturer-image\">\n<img alt=\"axeldoors\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/axeldoors_222x315.png\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/tsitadel\">\n<div class=\"manufacturer-image\">\n<img alt=\"citadel2\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/citadel2_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/fineber\">\n<div class=\"manufacturer-image\">\n<img alt=\"fineber\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/fineber_222x315.png\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/sibir-profil\">\n<div class=\"manufacturer-image\">\n<img alt=\"sibprofil\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/sibprofil_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/lui-door\">\n<div class=\"manufacturer-image\">\n<img alt=\"luidoor\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/luidoor_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/optima-porte\">\n<div class=\"manufacturer-image\">\n<img alt=\"optimporte\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/optimporte_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/profil-doors\">\n<div class=\"manufacturer-image\">\n<img alt=\"profildoors\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/profildoors_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/puerto\">\n<div class=\"manufacturer-image\">\n<img alt=\"puerto\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/puerto_222x315.png\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/steel-door\">\n<div class=\"manufacturer-image\">\n<img alt=\"steeldoor\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/steeldoor_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/tixx\">\n<div class=\"manufacturer-image\">\n<img alt=\"tixx\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/tixx_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/zadoor\">\n<div class=\"manufacturer-image\">\n<img alt=\"COM_VIRTUEMART_NO_IMAGE_SET \" decoding=\"async\" src=\"__MD_ASSET__/source/components/com_virtuemart/assets/images/vmgeneral/noimage.gif\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/altaj-master\">\n<div class=\"manufacturer-image\">\n<img alt=\"altaimaster\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/altaimaster_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/argus\">\n<div class=\"manufacturer-image\">\n<img alt=\"argus\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/argus_222x315.png\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/valsta\">\n<div class=\"manufacturer-image\">\n<img alt=\"logo-1\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/logo-1_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/vybor\">\n<div class=\"manufacturer-image\">\n<img alt=\"vibor\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/vibor_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/dveri-altaj\">\n<div class=\"manufacturer-image\">\n<img alt=\"dverialtay\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/dverialtay_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/dveri-iz-massiva\">\n<div class=\"manufacturer-image\">\n<img alt=\"massiv\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/massiv_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/dvernaya-liniya\">\n<div class=\"manufacturer-image\">\n<img alt=\"dverlinia\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/dverlinia_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/dubrava-sibir\">\n<div class=\"manufacturer-image\">\n<img alt=\"dubr\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/dubr_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/zavod-stalnykh-dverej-sibir\">\n<div class=\"manufacturer-image\">\n<img alt=\"logo_sibir\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/logo_sibir_222x315.png\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/leskom\">\n<div class=\"manufacturer-image\">\n<img alt=\"leskom\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/leskom_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/lesma\">\n<div class=\"manufacturer-image\">\n<img alt=\"lesma\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/lesma_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/printsip\">\n<div class=\"manufacturer-image\">\n<img alt=\"princip\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/princip_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/rents\">\n<div class=\"manufacturer-image\">\n<img alt=\"renc\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/renc_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/retvizan\">\n<div class=\"manufacturer-image\">\n<img alt=\"retvizan7\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/retvizan7_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/sobranie\">\n<div class=\"manufacturer-image\">\n<img alt=\"sobranie\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/sobranie_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/forpost\">\n<div class=\"manufacturer-image\">\n<img alt=\"forpost\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/forpost_222x315.png\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/fregat\">\n<div class=\"manufacturer-image\">\n<img alt=\"fregat3\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/fregat3_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/tsenturion-g-novosibirsk\">\n<div class=\"manufacturer-image\">\n<img alt=\"centurion\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/centurion_222x315.jpg\"/> </div>\n</a>\n</div>\n<div class=\"manufacturer-block\">\n<a data-source-link=\"true\" href=\"https://mirdverey-biysk.ru/catalog/manufacturers/yudm\">\n<div class=\"manufacturer-image\">\n<img alt=\"udm\" decoding=\"async\" src=\"__MD_ASSET__/source/images/virtuemart/manufacturer/resized/udm_222x315.png\"/> </div>\n</a>\n</div>\n</div>\n<br style=\"clear:both;\"/>\n</div></div></div></div></div></div></div></section>",
+      "new": "[md_brands]"
+    }
+  ]
+}

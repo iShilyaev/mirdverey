@@ -42,6 +42,9 @@ foreach ($pages as $page) {
             'comment_status' => 'closed',
             'ping_status' => 'closed',
         ];
+        if ($path === '/kontact') {
+            $fields['post_content'] = '<!-- wp:shortcode -->' . "\n" . '[md_contact_details]' . "\n" . '<!-- /wp:shortcode -->';
+        }
         if ($id) {
             wp_save_post_revision($id);
             $fields['ID'] = $id;

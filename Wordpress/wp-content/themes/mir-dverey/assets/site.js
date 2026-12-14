@@ -38,7 +38,7 @@
     track.before(wrapper);
     wrapper.append(track);
     track.setAttribute('tabindex', '0');
-    track.setAttribute('aria-label', track.classList.contains('manufacturer-slider') ? 'Производители' : 'Рекомендуемые товары');
+    track.setAttribute('aria-label', track.classList.contains('manufacturer-slider') ? 'Бренды' : 'Рекомендуемые товары');
     [-1, 1].forEach((direction) => {
       const button = document.createElement('button');
       button.type = 'button';

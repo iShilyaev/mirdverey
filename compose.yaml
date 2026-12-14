@@ -78,6 +78,8 @@ services:
       - ./Wordpress:/var/www/html
       - ./scripts/bootstrap.sh:/opt/bootstrap.sh:ro
       - ./scripts/import-pages.php:/opt/import-pages.php:ro
+      - ./scripts/import-site-settings.php:/opt/import-site-settings.php:ro
+      - ./scripts/import-catalog-taxonomies.php:/opt/import-catalog-taxonomies.php:ro
       - ./migration:/opt/migration:ro
       - ./wp-cli.yml:/opt/wp-cli.yml:ro
       - ./docker/php/local.ini:/usr/local/etc/php/conf.d/local.ini:ro

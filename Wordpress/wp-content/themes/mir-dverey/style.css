@@ -11,6 +11,7 @@ License: GNU General Public License v2 or later
 /* Source styles live in assets/source. These rules adapt the layout to WordPress. */
 .md-skip-link { position: fixed; left: 16px; top: -100px; z-index: 100000; background: white; padding: 12px 20px; }
 .md-skip-link:focus { top: 12px; }
+.md-site-name { font-size: 30px; font-weight: 700; color: #954824; }
 a:focus-visible, button:focus-visible { outline: 3px solid #954824; outline-offset: 4px; }
 .md-page-content { min-height: 220px; }
 .md-page-content iframe, .md-page-content img { max-width: 100%; }
@@ -41,6 +42,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid #954824; outline-offs
 .manufacturer-slider > .manufacturer-block { flex: 0 0 calc((100% - 180px) / 7); scroll-snap-align: start; }
 .manufacturer-slider .manufacturer-image { display: grid; align-items: center; height: 95px; }
 .manufacturer-slider img { max-height: 90px; width: auto; margin: auto; }
+.md-brand-name { font-size: 19px; font-weight: 700; text-align: center; }
+#sp-icons .item1 { background-color: #954824; }
 .vmcat-menu .toggler { border: 0; background: transparent; cursor: pointer; }
 .vmcat-menu .parent.open > ul { display: block; }
 .offcanvas-menu { visibility: hidden; }

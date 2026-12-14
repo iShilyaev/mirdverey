@@ -1,6 +1,9 @@
 <?php
 defined('ABSPATH') || exit;
 
+require_once get_template_directory() . '/inc/site-settings.php';
+require_once get_template_directory() . '/inc/catalog.php';
+
 function md_site_data(): array
 {
     static $data;
@@ -21,8 +24,25 @@ function md_resolve_urls(string $html): string
 
 function md_part(string $name): void
 {
+    if ($name === 'messenger') {
+        echo md_render_template('messenger');
+        return;
+    }
     // These fragments are generated from the reviewed source HTML, not user input.
-    echo md_resolve_urls(md_site_data()['parts'][$name] ?? ''); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+    $html = md_site_data()['parts'][$name] ?? '';
+    foreach (['__MD_SITE_LOGO__' => 'logo', '__MD_HEADER_CONTACTS__' => 'header-contacts', '__MD_FOOTER_CONTACTS__' => 'footer-contacts'] as $placeholder => $template) {
+        if (str_contains($html, $placeholder)) {
+            $html = str_replace($placeholder, md_render_template($template), $html);
+        }
+    }
+    echo md_local_catalog_links(md_resolve_urls($html)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+}
+
+function md_render_template(string $name): string
+{
+    ob_start();
+    get_template_part('template-parts/' . $name);
+    return ob_get_clean();
 }
 
 add_action('after_setup_theme', function () {
@@ -68,8 +88,8 @@ add_action('wp_enqueue_scripts', function () {
 });
 
 add_filter('body_class', function (array $classes): array {
-    $source = get_post_meta(get_queried_object_id(), '_md_source_body_classes', true);
-    $classes = array_merge($classes, is_array($source) ? $source : ['site', 'helix-ultimate', 'layout-fluid']);
+    $source = is_singular() ? get_post_meta(get_queried_object_id(), '_md_source_body_classes', true) : [];
+    $classes = array_merge($classes, is_array($source) && $source ? $source : ['site', 'helix-ultimate', 'layout-fluid', 'ltr', 'offcanvs-position-right']);
     return array_unique(array_diff($classes, ['offcanvas-init']));
 });
 
@@ -82,5 +102,5 @@ add_filter('nav_menu_link_attributes', function (array $attributes, $item, $args
 
 // Imported pages carry their own spacing and HTML blocks from the source layout.
 add_filter('the_content', function (string $content): string {
-    return md_resolve_urls($content);
+    return md_local_catalog_links(md_resolve_urls($content));
 }, 8);

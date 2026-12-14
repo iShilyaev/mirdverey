@@ -9,7 +9,7 @@ import json
 import posixpath
 import re
 from pathlib import Path
-from urllib.parse import quote, unquote, urljoin, urlsplit, urlunsplit, parse_qs
+from urllib.parse import quote, unquote, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 from bs4 import BeautifulSoup, Comment
@@ -107,10 +107,7 @@ def map_frame(script):
     src = script.get('src', '')
     if 'api-maps.yandex.ru/services/constructor/' not in src:
         return
-    constructor = parse_qs(urlsplit(src).query).get('um', [''])[0]
-    frame = BeautifulSoup('<iframe class="md-map" loading="lazy" title="Мир дверей на карте Бийска" width="100%" height="430" style="border:0"></iframe>', 'html.parser').iframe
-    frame['src'] = 'https://yandex.ru/map-widget/v1/?um=' + constructor + '&source=constructor&scroll=false'
-    script.replace_with(frame)
+    script.replace_with('[md_site_map]')
 
 
 def clean(node):
@@ -198,6 +195,10 @@ for module in header_top.select('.sp-module'):
     if module.select_one('.jb.cookie'):
         module.decompose()
 header = clean(home.select_one('#sp-header'))
+header.select_one('#sp-logo .logo').clear()
+header.select_one('#sp-logo .logo').append('__MD_SITE_LOGO__')
+header.select_one('#sp-header-info .custom').clear()
+header.select_one('#sp-header-info .custom').append('__MD_HEADER_CONTACTS__')
 search = header.select_one('form')
 if search:
     search['action'] = 'https://mirdverey-biysk.ru/catalog'
@@ -236,6 +237,8 @@ for product in featured.select('.product-block'):
 
 home_body = fragment(home.select_one('#sp-main-body'))
 home_body = home_body.replace('href="#">Подробнее', 'href="__MD_HOME__/about">Подробнее')
+directions = home.select_one('#sp-icons a.item1').find_parent('div', class_='custom')
+home_directions = fragment(home.select_one('#sp-section-7')).replace(fragment(directions), '[md_product_categories]')
 parts = {
     'top': str(header_top), 'header': str(header),
     'catalog_nav': fragment(home.select_one('#sp-vmmenu')),
@@ -244,6 +247,11 @@ parts = {
     'mobile_menu': fragment(home.select_one('.offcanvas-menu')),
     'messenger': fragment(home.select_one('#whatsapp_widget')),
 }
+footer = BeautifulSoup(parts['footer'], 'html.parser')
+footer.select_one('#sp-bottom4 .custom').clear()
+footer.select_one('#sp-bottom4 .custom').append('__MD_FOOTER_CONTACTS__')
+parts['footer'] = str(footer)
+parts['messenger'] = ''  # Rendered from the shared site settings.
 # The broken source link points to a 404 component; omit it from navigation.
 mobile = BeautifulSoup(parts['mobile_menu'], 'html.parser')
 for link in mobile.select('a[href*="Itemid=311"]'):
@@ -256,10 +264,12 @@ for path, soup in soups.items():
     if path == '/':
         content = ''.join([
             fragment(slider_soup), fragment(home.select_one('#sp-section-6')),
-            fragment(home.select_one('#sp-section-7')), str(featured), home_body,
-            fragment(home.select_one('#sp-section-13')), fragment(home.select_one('#sp-section-14')),
+            home_directions, str(featured), home_body,
+            fragment(home.select_one('#sp-section-13')), '[md_brands]',
             fragment(home.select_one('#sp-section-15')),
         ])
+    elif path == '/kontact':
+        content = '[md_contact_details]'
     else:
         body = main.select_one('[itemprop=articleBody]') if main else None
         if body:
