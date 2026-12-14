@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!docker/
+!docker/php/
+!docker/php/local.ini
+!Wordpress/
+!Wordpress/wp-content/
+!Wordpress/wp-content/themes/
+!Wordpress/wp-content/themes/mir-dverey-test/
+!Wordpress/wp-content/themes/mir-dverey-test/**

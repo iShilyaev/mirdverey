@@ -1,0 +1,8 @@
+.env
+/Wordpress/*
+!/Wordpress/wp-content/
+/Wordpress/wp-content/*
+!/Wordpress/wp-content/themes/
+/Wordpress/wp-content/themes/*
+!/Wordpress/wp-content/themes/mir-dverey-test/
+.DS_Store
