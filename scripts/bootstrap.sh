@@ -24,7 +24,7 @@ if ! wp core is-installed; then
 fi
 
 wp language core install ru_RU --activate
-wp theme activate mir-dverey-test
+wp theme activate mir-dverey
 
 for plugin in woocommerce advanced-custom-fields wordpress-seo; do
   source="$plugin"
@@ -41,15 +41,7 @@ done
 
 wp option update blog_public 0
 wp option update timezone_string Asia/Tbilisi
-wp option update blogdescription 'Тестовое окружение для переноса сайта «Мир дверей»'
-
-# Create the demo content once; subsequent runs preserve edits in the admin panel.
-home_id="$(wp post list --post_type=page --name=home --field=ID)"
-if [ -z "$home_id" ]; then
-  home_id="$(wp post create --post_type=page --post_name=home --post_title='Главная' --post_status=publish --post_content='<!-- wp:paragraph --><p>WordPress установлен. Здесь появится сайт «Мир дверей».</p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Это тестовая страница. Текст можно изменить в административной панели, в разделе «Страницы».</p><!-- /wp:paragraph -->' --porcelain)"
-fi
-wp option update show_on_front page
-wp option update page_on_front "$home_id"
-wp rewrite structure '/%postname%/' --hard
+wp eval-file /opt/import-pages.php
+wp rewrite structure '/%postname%' --hard
 echo "Сайт: $WP_URL"
 echo "Админка: $WP_URL/wp-admin/"

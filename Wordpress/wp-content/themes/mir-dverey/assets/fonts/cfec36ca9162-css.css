@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'PT Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("9aa55d275a8a-jizYRExUiTo99u79D0e0ysmN.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'PT Sans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("d95fcdc60ad8-jizdRExUiTo99u79D0e8fOydIhUY.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'PT Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("64d9d70c5b80-jizaRExUiTo99u79D0-EwA.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'PT Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("5b20d4f6e72b-jizfRExUiTo99u79B_mh0OOtKA.ttf") format('truetype');
+}

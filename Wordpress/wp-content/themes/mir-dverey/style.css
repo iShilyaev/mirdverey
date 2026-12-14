@@ -1,0 +1,97 @@
+/*
+Theme Name: Мир дверей
+Description: Перенос оформления и информационных страниц mirdverey-biysk.ru на WordPress.
+Version: 1.0.0
+Author: Igor Shilyaev
+Text Domain: mir-dverey
+Requires PHP: 8.3
+License: GNU General Public License v2 or later
+*/
+
+/* Source styles live in assets/source. These rules adapt the layout to WordPress. */
+.md-skip-link { position: fixed; left: 16px; top: -100px; z-index: 100000; background: white; padding: 12px 20px; }
+.md-skip-link:focus { top: 12px; }
+a:focus-visible, button:focus-visible { outline: 3px solid #954824; outline-offset: 4px; }
+.md-page-content { min-height: 220px; }
+.md-page-content iframe, .md-page-content img { max-width: 100%; }
+.md-page-content table { display: block; max-width: 100%; overflow-x: auto; }
+.md-page-content .article-header h1 { overflow-wrap: anywhere; }
+.md-map { display: block; width: 100%; }
+.md-hero { position: relative; height: min(33.357vw, 467px); min-height: 170px; overflow: hidden; background: #f7f7f7; }
+.md-slides, .md-slide { height: 100%; }
+.md-slide { display: none; background-position: center top; background-size: cover; }
+.md-slide.is-active { display: block; }
+.md-slide-copy { padding-top: min(8.7vw, 122px); }
+.md-slide-title { color: #333; font-size: clamp(18px, 3.57vw, 50px); font-weight: 700; line-height: 1.2; margin: 0 0 min(3vw, 42px); }
+.md-slide-description { color: #333; font-size: clamp(12px, 1.43vw, 20px); line-height: 1.2; margin: 0; }
+.md-slide-prev, .md-slide-next { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: #333b; color: white; font: 42px/32px Arial, sans-serif; cursor: pointer; }
+.md-slide-prev { left: 20px; }
+.md-slide-next { right: 20px; }
+.md-slide-prev:hover, .md-slide-next:hover { background: #954824; }
+.md-carousel { position: relative; }
+.vmslider.product-wrap { display: flex; flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.vmslider.product-wrap::-webkit-scrollbar, .manufacturer-slider::-webkit-scrollbar { display: none; }
+.vmslider.product-wrap > .product-block { flex: 0 0 25%; max-width: 25%; scroll-snap-align: start; padding: 5px 10px; }
+.vmslider.product-wrap .product-block .card { width: 100%; }
+.vmslider.product-wrap .product-image img { margin-inline: auto; max-height: 315px; object-fit: contain; }
+.md-carousel-arrow { position: absolute; top: 42%; z-index: 2; border: 0; border-radius: 50%; width: 38px; height: 38px; background: #954824; color: white; font-size: 26px; line-height: 1; cursor: pointer; }
+.md-carousel-arrow.prev { left: -15px; }
+.md-carousel-arrow.next { right: -15px; }
+.manufacturer-slider { display: flex; flex-wrap: nowrap; gap: 30px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; align-items: center; }
+.manufacturer-slider > .manufacturer-block { flex: 0 0 calc((100% - 180px) / 7); scroll-snap-align: start; }
+.manufacturer-slider .manufacturer-image { display: grid; align-items: center; height: 95px; }
+.manufacturer-slider img { max-height: 90px; width: auto; margin: auto; }
+.vmcat-menu .toggler { border: 0; background: transparent; cursor: pointer; }
+.vmcat-menu .parent.open > ul { display: block; }
+.offcanvas-menu { visibility: hidden; }
+.offcanvas-active .offcanvas-menu { visibility: visible; }
+.offcanvas-active #whatsapp_widget, .offcanvas-active .md-cookie { display: none; }
+.sp-megamenu-parent .sp-has-child:focus-within > .sp-dropdown { display: block; }
+#offcanvas-toggler, #offcanvas-toggler > i { color: #fff; }
+.md-mobile-pages { border-bottom: 1px solid #ddd; padding-bottom: 16px; }
+.md-mobile-pages .menu { list-style: none; padding: 0; }
+.md-mobile-pages .menu a { display: block; padding: 8px 0; }
+.md-lightbox { border: 0; padding: 0; max-width: 94vw; max-height: 94vh; background: transparent; color: white; overflow: visible; }
+.md-lightbox::backdrop { background: #000d; }
+.md-lightbox img { max-width: 90vw; max-height: 84vh; object-fit: contain; }
+.md-lightbox button { position: absolute; border: 0; background: #333d; color: white; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; font-size: 30px; }
+.md-lightbox .close { top: -16px; right: -16px; opacity: 1; }
+.md-lightbox .prev { left: 0; top: 50%; }
+.md-lightbox .next { right: 0; top: 50%; }
+.md-cookie { position: fixed; bottom: 16px; left: 16px; z-index: 10000; max-width: min(440px, calc(100vw - 32px)); background: #222; color: white; padding: 20px; border-radius: 4px; box-shadow: 0 4px 20px #0003; }
+.md-cookie[hidden] { display: none; }
+.md-cookie p { margin-bottom: 12px; }
+.md-cookie a { color: #f7b487; text-decoration: underline; }
+.md-cookie button { margin: 0; }
+.md-empty { padding: 60px 15px; }
+@media (max-width: 991px) {
+  .vmslider.product-wrap > .product-block { flex-basis: 50%; max-width: 50%; }
+  .manufacturer-slider > .manufacturer-block { flex-basis: calc((100% - 90px) / 4); }
+  .md-carousel-arrow.prev { left: 0; }
+  .md-carousel-arrow.next { right: 0; }
+}
+@media (max-width: 767px) {
+  #whatsapp_widget { top: auto; bottom: 180px; }
+  #sp-vmtop ul.menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 15px; }
+  #sp-vmtop ul.menu li { margin: 0; }
+  .md-hero { min-height: 210px; }
+  .md-slide-copy { padding-top: 45px; padding-left: 38px; }
+  .md-slide-title { max-width: 57%; font-size: 24px; margin-bottom: 20px; }
+  .md-slide-description { max-width: 48%; font-size: 12px; }
+  .md-slide-description br { display: none; }
+  .md-slide-prev, .md-slide-next { width: 28px; height: 28px; font-size: 30px; line-height: 24px; }
+  .md-slide-prev { left: 4px; }
+  .md-slide-next { right: 4px; }
+  .md-page-content .article-header h1 { font-size: 28px; }
+  .manufacturer-slider > .manufacturer-block { flex-basis: calc((100% - 30px) / 2); }
+  .jbzoo .items.items-col-3 > .column { width: 50%; }
+  .jbzoo-item.jbzoo-item-novosti.jbzoo-item-teaser .item-image { float: none; margin: 0 0 16px; }
+  .jbzoo .items .jbzoo-item img { height: auto; }
+}
+@media (max-width: 420px) {
+  .vmslider.product-wrap > .product-block { flex-basis: 85%; max-width: 85%; }
+  .jbzoo .items.items-col-3 > .column { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
